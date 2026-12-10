@@ -1,0 +1,31 @@
+{
+  "name": "japanese-typing-game",
+  "version": "1.0.0",
+  "description": "1分間で遊ぶ日本語タイピングゲーム",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.example.japanese-typing-game",
+    "productName": "日本語タイピングゲーム",
+    "win": {
+      "target": ["nsis"],
+      "artifactName": "日本語タイピングゲーム-${version}-setup.exe"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "style.css",
+      "script.js",
+      "main.js"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  }
+}
